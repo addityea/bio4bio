@@ -1,2 +1,13 @@
 # bio4bio
-CG Retreat 2025: W2: A repo to guide discussions and enable cooperations between bioinformaticians
+
+## CG Retreat 2025: Workshop #2: Bioinformatics for bioinformaticians
+
+A repo to guide discussions and enable cooperations between bioinformaticians
+
+## How does this work?
+
+We are all bioinformaticians, so let's learn from each other. Share your experience and gain from others!
+
+Create issues and/ or vote on current issues that you feel like discussing during the session.
+
+We will add summaries to the issues and an overall summary here.
