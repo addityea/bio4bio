@@ -11,3 +11,9 @@ We are all bioinformaticians, so let's learn from each other. Share your experie
 Create issues and/ or vote on current issues that you feel like discussing during the session.
 
 We will add summaries to the issues and an overall summary here.
+
+## Theme
+
+- Make our lives easier!
+- Learn from each other
+- Bioinformaticians anonymous: Bring it in. It's all good. We hear you! :)
