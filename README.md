@@ -20,4 +20,5 @@ We will add summaries to the issues and an overall summary here.
 
 ## Links
 
-- [NBIS FAIR research workshop](https://nbisweden.github.io/workshop-reproducible-research/home_schedule.html)
+- [NBIS FAIR research workshop](https://nbisweden.github.io/workshop-reproducible-research/home_schedule.html): Self paced course on FAIR research practices
+- [DOME](https://dome-ml.org/): Community Standard for Transparent Machine Learning: Database of annotations for published papers describing machine learning moethods in biology
