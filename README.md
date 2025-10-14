@@ -22,3 +22,10 @@ We will add summaries to the issues and an overall summary here.
 
 - [NBIS FAIR research workshop](https://nbisweden.github.io/workshop-reproducible-research/home_schedule.html): Self paced course on FAIR research practices
 - [DOME](https://dome-ml.org/): Community Standard for Transparent Machine Learning: Database of annotations for published papers describing machine learning moethods in biology
+- [CodeCarbon](https://codecarbon.io/): Track and reduce the carbon footprint of your code
+- [ReproZip](https://www.reprozip.org/): Tool to help you package your research code and data for reproducibility
+- [FAIR Cookbook](https://faircookbook.elixir-europe.org/): A collection of practical recipes to help you make your data and services FAIR
+- [nf-core](https://nf-co.re/): A community effort to collect a curated set of analysis pipelines built using Nextflow
+- [Snakemake](https://snakemake.github.io/): A workflow management system to create reproducible and scalable data analyses
+- [Nextflow](https://www.nextflow.io/): A workflow management system to run and scale bioinformatics pipelines
+- [Dockstore](https://dockstore.org/): A platform for sharing and finding bioinformatics tools and workflows
