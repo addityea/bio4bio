@@ -18,6 +18,22 @@ We will add summaries to the issues and an overall summary here.
 - Learn from each other
 - Bioinformaticians anonymous: Bring it in. It's all good. We hear you! :)
 
+## Slide deck
+
+Slides are rendered using Quarto and can be rendered using the following command inside the assets folder:
+
+```bash
+quarto render slides/bio4bio_workshop.qmd
+```
+
+The output will be saved to `assets/docs/slides/bio4bio_workshop.html`.
+
+It uses the [Specky theme](https://github.com/royfrancis/specky/tree/main?tab=readme-ov-file), generally used by NBIS.
+
+### Rendered Slides
+
+Link to rendered slides: [bio4bio_workshop.html](assets/docs/slides/bio4bio_workshop.html)
+
 ## Links
 
 - [NBIS FAIR research workshop](https://nbisweden.github.io/workshop-reproducible-research/home_schedule.html): Self paced course on FAIR research practices

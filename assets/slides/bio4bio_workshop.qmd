@@ -1,0 +1,109 @@
+---
+title: "Bioinformatics for Bioinformaticians"
+format: revealjs
+---
+
+### 🖥️ 1. Dealing with HPCs
+- 🏢 Types and sufficiency of available HPC resources
+- ⏱️ Strategies for queue management/wait times
+- 🖥️ Best practices with systems (like Bianca)
+- 📦 Containerization vs environment modules
+- 🆘 Tips/troubleshooting for HPC newcomers
+
+[Bianca HPC (Sweden)](https://www.snic.se/computing-systems/bianca/)
+
+---
+
+### 🤖 2. Trusting AI with Production Data Scripts
+- 🤔 Would you trust AI to modify production data?
+- 🐞 Validation/debugging AI-generated code or analysis
+- 🧑‍💻 Boundary for AI automation vs human control
+- 🔗 Experience integrating AI models in pipelines
+- 🔄 Changing roles of bioinformaticians with AI
+
+[AlphaFold](https://alphafold.ebi.ac.uk/) | [scGPT](https://scgpt.ai/)
+
+---
+
+### 🛠️ 3. Workflow Managers
+- ⏳ When do you need a workflow manager?
+- 🏆 Preferred workflow managers ([Nextflow](https://www.nextflow.io/), [Snakemake](https://snakemake.readthedocs.io/))
+- 🧩 Impact of workflow manager or lack thereof
+- 🆘 Onboarding/troubleshooting best practices
+
+---
+
+### 📦 4. Containers, Package Managers, and Their Integration
+- 🗂️ Frequency and type of containers used
+- 📦 Preferred package managers and reasons
+- 🧪 Experiences with new tools (Pixi, etc.)
+- ⚠️ Best practices/horror stories mixing containers/managers
+- 🕸️ Managing complex dependency trees for reproducibility
+
+[Singularity](https://sylabs.io/) | [Docker](https://www.docker.com/) | [Mamba](https://mamba.readthedocs.io/)
+
+---
+
+### 🛑 5. Top Hurdles in Your Usual Work
+- 🚧 Biggest day-to-day hurdles (technical/organizational)
+- 🧰 Effective solutions or workarounds?
+- 🔄 Unique recurring pain points in bioinformatics?
+- 🤔 What could be done collaboratively?
+
+---
+
+### 📤 6. Data Sharing and Collaboration in Bioinformatics
+- 🔗 Tools for sharing data/code
+- 🔒 Navigating privacy/GDPR/data security
+- 🏷️ Metadata/workflow description standards
+- 🗃️ Experiences with public data repositories
+- 🧑‍💻 Technical/management collaboration barriers
+
+[ENA](https://www.ebi.ac.uk/ena) | [GEO](https://www.ncbi.nlm.nih.gov/geo/) | [Zenodo](https://zenodo.org/)
+
+---
+
+### 🧬 7. Interpreting Multi-omics Data
+- 🛠️ Frameworks/packages for multi-omics analysis
+- 🧹 Handling batch effects, normalization, covariates
+- 🧩 Integration challenges or unexpected results
+- 📈 Visualization strategies for multi-omics
+- 🦠 Single-cell/spatial multi-omics experience
+
+[MixOmics R Package](http://mixomics.org/) | [MOFA+](https://github.com/bioFAM/MOFA2)
+
+---
+
+### 🚀 8. Keeping Up with Bioinformatics Trends and Tools
+- 📰 Sources for new bioinformatics developments
+- 🧪 How to assess new tools?
+- 🌟 Must-follow resources (newsletters, social media)
+- 💎 Hidden gem tools?
+- 🤯 Avoiding analysis paralysis from too many choices
+
+[BioStars](https://www.biostars.org/) | [Bioinformatics StackExchange](https://bioinformatics.stackexchange.com/)
+
+---
+
+### 📢 9. Communicating Bioinformatics Results to Non-specialists
+- 📊 Visualization/explanation for non-specialists
+- ❓ Common bioinformatics communication issues
+- 🗣️ Handling requests for “simple” answers
+- 📝 Effective report/presentation tools
+- 🤝 Tips for interdisciplinary teamwork
+
+[Resource: DataViz for Biologists](https://dataviz.shef.ac.uk/)
+
+---
+
+### 🌱 10. Sustainable and Reproducible Bioinformatics
+- ♻️ How to make analyses reproducible and sustainable?
+- 🧮 Tools for reproducibility audits ([CodeCarbon](https://mlco2.github.io/codecarbon/), [ReproZip](https://www.reprozip.org/))?
+- 📄 Documentation and future-proofing strategies
+- ⚡ Balancing speed with thorough documentation
+- 🌍 Greener/less resource-intensive pipelines
+
+---
+
+### Thank you
+Questions?
