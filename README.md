@@ -32,7 +32,7 @@ It uses the [Specky theme](https://github.com/royfrancis/specky/tree/main?tab=re
 
 ### Rendered Slides
 
-Link to rendered slides: [bio4bio_workshop.html](assets/docs/slides/bio4bio_workshop.html)
+Link to rendered slides: [bio4bio_workshop.html](https://htmlpreview.github.io/?https://raw.githubusercontent.com/addityea/bio4bio/refs/heads/main/assets/docs/slides/bio4bio_workshop.html#/title-slide)
 
 ## Links
 
