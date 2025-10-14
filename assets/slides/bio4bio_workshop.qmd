@@ -1,7 +1,11 @@
 ---
 title: "Bioinformatics for Bioinformaticians"
+subtitle: "CG Platform Retreat 2025"
+date: "16-Oct-2025"
 format: revealjs
 ---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
 ### 🖥️ 1. Dealing with HPCs
 - 🏢 Types and sufficiency of available HPC resources
@@ -14,6 +18,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 🤖 2. Trusting AI with Production Data Scripts
 - 🤔 Would you trust AI to modify production data?
 - 🐞 Validation/debugging AI-generated code or analysis
@@ -25,6 +31,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 🛠️ 3. Workflow Managers
 - ⏳ When do you need a workflow manager?
 - 🏆 Preferred workflow managers ([Nextflow](https://www.nextflow.io/), [Snakemake](https://snakemake.readthedocs.io/))
@@ -32,6 +40,8 @@ format: revealjs
 - 🆘 Onboarding/troubleshooting best practices
 
 ---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
 ### 📦 4. Containers, Package Managers, and Their Integration
 - 🗂️ Frequency and type of containers used
@@ -44,6 +54,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 🛑 5. Top Hurdles in Your Usual Work
 - 🚧 Biggest day-to-day hurdles (technical/organizational)
 - 🧰 Effective solutions or workarounds?
@@ -51,6 +63,8 @@ format: revealjs
 - 🤔 What could be done collaboratively?
 
 ---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
 ### 📤 6. Data Sharing and Collaboration in Bioinformatics
 - 🔗 Tools for sharing data/code
@@ -63,6 +77,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 🧬 7. Interpreting Multi-omics Data
 - 🛠️ Frameworks/packages for multi-omics analysis
 - 🧹 Handling batch effects, normalization, covariates
@@ -73,6 +89,8 @@ format: revealjs
 [MixOmics R Package](http://mixomics.org/) | [MOFA+](https://github.com/bioFAM/MOFA2)
 
 ---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
 ### 🚀 8. Keeping Up with Bioinformatics Trends and Tools
 - 📰 Sources for new bioinformatics developments
@@ -85,6 +103,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 📢 9. Communicating Bioinformatics Results to Non-specialists
 - 📊 Visualization/explanation for non-specialists
 - ❓ Common bioinformatics communication issues
@@ -96,6 +116,8 @@ format: revealjs
 
 ---
 
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
 ### 🌱 10. Sustainable and Reproducible Bioinformatics
 - ♻️ How to make analyses reproducible and sustainable?
 - 🧮 Tools for reproducibility audits ([CodeCarbon](https://mlco2.github.io/codecarbon/), [ReproZip](https://www.reprozip.org/))?
@@ -105,5 +127,11 @@ format: revealjs
 
 ---
 
-### Thank you
-Questions?
+##  {background-image="../../assets/images/home.webp"}
+
+::: {.v-center .center}
+::: {}
+
+[Thank you!]{.largest}
+
+[Questions?]{.larger}

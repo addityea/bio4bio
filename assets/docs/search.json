@@ -5,5 +5,82 @@
     "title": "Bioinformatics for Bioinformaticians",
     "section": "🧑‍🔬 Workshop Topics (from GitHub Issues)",
     "text": "🧑‍🔬 Workshop Topics (from GitHub Issues)"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section",
+    "href": "slides/bio4bio_workshop.html#section",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🖥️ 1. Dealing with HPCs\n\n🏢 Types and sufficiency of available HPC resources\n⏱️ Strategies for queue management/wait times\n🖥️ Best practices with systems (like Bianca)\n📦 Containerization vs environment modules\n🆘 Tips/troubleshooting for HPC newcomers\n\nBianca HPC (Sweden)"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-1",
+    "href": "slides/bio4bio_workshop.html#section-1",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🤖 2. Trusting AI with Production Data Scripts\n\n🤔 Would you trust AI to modify production data?\n🐞 Validation/debugging AI-generated code or analysis\n🧑‍💻 Boundary for AI automation vs human control\n🔗 Experience integrating AI models in pipelines\n🔄 Changing roles of bioinformaticians with AI\n\nAlphaFold | scGPT"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-2",
+    "href": "slides/bio4bio_workshop.html#section-2",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🛠️ 3. Workflow Managers\n\n⏳ When do you need a workflow manager?\n🏆 Preferred workflow managers (Nextflow, Snakemake)\n🧩 Impact of workflow manager or lack thereof\n🆘 Onboarding/troubleshooting best practices"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-3",
+    "href": "slides/bio4bio_workshop.html#section-3",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "📦 4. Containers, Package Managers, and Their Integration\n\n🗂️ Frequency and type of containers used\n📦 Preferred package managers and reasons\n🧪 Experiences with new tools (Pixi, etc.)\n⚠️ Best practices/horror stories mixing containers/managers\n🕸️ Managing complex dependency trees for reproducibility\n\nSingularity | Docker | Mamba"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-4",
+    "href": "slides/bio4bio_workshop.html#section-4",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🛑 5. Top Hurdles in Your Usual Work\n\n🚧 Biggest day-to-day hurdles (technical/organizational)\n🧰 Effective solutions or workarounds?\n🔄 Unique recurring pain points in bioinformatics?\n🤔 What could be done collaboratively?"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-5",
+    "href": "slides/bio4bio_workshop.html#section-5",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "📤 6. Data Sharing and Collaboration in Bioinformatics\n\n🔗 Tools for sharing data/code\n🔒 Navigating privacy/GDPR/data security\n🏷️ Metadata/workflow description standards\n🗃️ Experiences with public data repositories\n🧑‍💻 Technical/management collaboration barriers\n\nENA | GEO | Zenodo"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-6",
+    "href": "slides/bio4bio_workshop.html#section-6",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🧬 7. Interpreting Multi-omics Data\n\n🛠️ Frameworks/packages for multi-omics analysis\n🧹 Handling batch effects, normalization, covariates\n🧩 Integration challenges or unexpected results\n📈 Visualization strategies for multi-omics\n🦠 Single-cell/spatial multi-omics experience\n\nMixOmics R Package | MOFA+"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-7",
+    "href": "slides/bio4bio_workshop.html#section-7",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🚀 8. Keeping Up with Bioinformatics Trends and Tools\n\n📰 Sources for new bioinformatics developments\n🧪 How to assess new tools?\n🌟 Must-follow resources (newsletters, social media)\n💎 Hidden gem tools?\n🤯 Avoiding analysis paralysis from too many choices\n\nBioStars | Bioinformatics StackExchange"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-8",
+    "href": "slides/bio4bio_workshop.html#section-8",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "📢 9. Communicating Bioinformatics Results to Non-specialists\n\n📊 Visualization/explanation for non-specialists\n❓ Common bioinformatics communication issues\n🗣️ Handling requests for “simple” answers\n📝 Effective report/presentation tools\n🤝 Tips for interdisciplinary teamwork\n\nResource: DataViz for Biologists"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-9",
+    "href": "slides/bio4bio_workshop.html#section-9",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "🌱 10. Sustainable and Reproducible Bioinformatics\n\n♻️ How to make analyses reproducible and sustainable?\n🧮 Tools for reproducibility audits (CodeCarbon, ReproZip)?\n📄 Documentation and future-proofing strategies\n⚡ Balancing speed with thorough documentation\n🌍 Greener/less resource-intensive pipelines"
+  },
+  {
+    "objectID": "slides/bio4bio_workshop.html#section-10",
+    "href": "slides/bio4bio_workshop.html#section-10",
+    "title": "Bioinformatics for Bioinformaticians",
+    "section": "",
+    "text": "Thank you!\nQuestions?"
   }
 ]
