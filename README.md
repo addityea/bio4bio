@@ -32,9 +32,8 @@ It uses the [Specky theme](https://github.com/royfrancis/specky/tree/main?tab=re
 
 ### Rendered Slides
 
-Link to rendered slides: [bio4bio_workshop](https://htmlpreview.github.io/?https://raw.githubusercontent.com/addityea/bio4bio/refs/heads/main/assets/docs/slides/bio4bio_workshop.html#/title-slide)
+Link to rendered slides: [Bio4Bio Workshop](https://rawcdn.githack.com/addityea/bio4bio/refs/heads/main/assets/docs/slides/bio4bio_workshop.html)
 
-**The render might not be perfect, better downlaod the html file and open it in a browser.**
 
 ## Links
 
