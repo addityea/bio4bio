@@ -33,30 +33,7 @@ format: revealjs
 
 ##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
-### 🛠️ 3. Workflow Managers
-- ⏳ When do you need a workflow manager?
-- 🏆 Preferred workflow managers ([Nextflow](https://www.nextflow.io/), [Snakemake](https://snakemake.readthedocs.io/))
-- 🧩 Impact of workflow manager or lack thereof
-- 🆘 Onboarding/troubleshooting best practices
-
----
-
-##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
-
-### 📦 4. Containers, Package Managers, and Their Integration
-- 🗂️ Frequency and type of containers used
-- 📦 Preferred package managers and reasons
-- 🧪 Experiences with new tools (Pixi, etc.)
-- ⚠️ Best practices/horror stories mixing containers/managers
-- 🕸️ Managing complex dependency trees for reproducibility
-
-[Singularity](https://sylabs.io/) | [Docker](https://www.docker.com/) | [Mamba](https://mamba.readthedocs.io/)
-
----
-
-##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
-
-### 🛑 5. Top Hurdles in Your Usual Work
+### 🛠️ 3. Top Hurdles in Your Usual Work
 - 🚧 Biggest day-to-day hurdles (technical/organizational)
 - 🧰 Effective solutions or workarounds?
 - 🔄 Unique recurring pain points in bioinformatics?
@@ -66,14 +43,37 @@ format: revealjs
 
 ##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
-### 📤 6. Data Sharing and Collaboration in Bioinformatics
-- 🔗 Tools for sharing data/code
-- 🔒 Navigating privacy/GDPR/data security
-- 🏷️ Metadata/workflow description standards
-- 🗃️ Experiences with public data repositories
-- 🧑‍💻 Technical/management collaboration barriers
+### 📦 4. Communicating Bioinformatics Results to Non-specialists
+- 📊 Visualization/explanation for non-specialists
+- ❓ Common bioinformatics communication issues
+- 🗣️ Handling requests for “simple” answers
+- 📝 Effective report/presentation tools
+- 🤝 Tips for interdisciplinary teamwork
 
-[ENA](https://www.ebi.ac.uk/ena) | [GEO](https://www.ncbi.nlm.nih.gov/geo/) | [Zenodo](https://zenodo.org/)
+[Resource: DataViz for Biologists](https://dataviz.shef.ac.uk/)
+
+---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
+### 🛑 5.  Workflow Managers
+- ⏳ When do you need a workflow manager?
+- 🏆 Preferred workflow managers ([Nextflow](https://www.nextflow.io/), [Snakemake](https://snakemake.readthedocs.io/))
+- 🧩 Impact of workflow manager or lack thereof
+- 🆘 Onboarding/troubleshooting best practices
+
+---
+
+##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
+
+### 📤 6. Containers, Package Managers, and Their Integration
+- 🗂️ Frequency and type of containers used
+- 📦 Preferred package managers and reasons
+- 🧪 Experiences with new tools (Pixi, etc.)
+- ⚠️ Best practices/horror stories mixing containers/managers
+- 🕸️ Managing complex dependency trees for reproducibility
+
+[Singularity](https://sylabs.io/) | [Docker](https://www.docker.com/) | [Mamba](https://mamba.readthedocs.io/)
 
 ---
 
@@ -105,14 +105,14 @@ format: revealjs
 
 ##  {background-image="../../assets/images/home.webp" background-opacity="0.2"}
 
-### 📢 9. Communicating Bioinformatics Results to Non-specialists
-- 📊 Visualization/explanation for non-specialists
-- ❓ Common bioinformatics communication issues
-- 🗣️ Handling requests for “simple” answers
-- 📝 Effective report/presentation tools
-- 🤝 Tips for interdisciplinary teamwork
+### 📢 9. Data Sharing and Collaboration in Bioinformatics
+- 🔗 Tools for sharing data/code
+- 🔒 Navigating privacy/GDPR/data security
+- 🏷️ Metadata/workflow description standards
+- 🗃️ Experiences with public data repositories
+- 🧑‍💻 Technical/management collaboration barriers
 
-[Resource: DataViz for Biologists](https://dataviz.shef.ac.uk/)
+[ENA](https://www.ebi.ac.uk/ena) | [GEO](https://www.ncbi.nlm.nih.gov/geo/) | [Zenodo](https://zenodo.org/)
 
 ---
 

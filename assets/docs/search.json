@@ -25,28 +25,28 @@
     "href": "slides/bio4bio_workshop.html#section-2",
     "title": "Bioinformatics for Bioinformaticians",
     "section": "",
-    "text": "🛠️ 3. Workflow Managers\n\n⏳ When do you need a workflow manager?\n🏆 Preferred workflow managers (Nextflow, Snakemake)\n🧩 Impact of workflow manager or lack thereof\n🆘 Onboarding/troubleshooting best practices"
+    "text": "🛠️ 3. Top Hurdles in Your Usual Work\n\n🚧 Biggest day-to-day hurdles (technical/organizational)\n🧰 Effective solutions or workarounds?\n🔄 Unique recurring pain points in bioinformatics?\n🤔 What could be done collaboratively?"
   },
   {
     "objectID": "slides/bio4bio_workshop.html#section-3",
     "href": "slides/bio4bio_workshop.html#section-3",
     "title": "Bioinformatics for Bioinformaticians",
     "section": "",
-    "text": "📦 4. Containers, Package Managers, and Their Integration\n\n🗂️ Frequency and type of containers used\n📦 Preferred package managers and reasons\n🧪 Experiences with new tools (Pixi, etc.)\n⚠️ Best practices/horror stories mixing containers/managers\n🕸️ Managing complex dependency trees for reproducibility\n\nSingularity | Docker | Mamba"
+    "text": "📦 4. Communicating Bioinformatics Results to Non-specialists\n\n📊 Visualization/explanation for non-specialists\n❓ Common bioinformatics communication issues\n🗣️ Handling requests for “simple” answers\n📝 Effective report/presentation tools\n🤝 Tips for interdisciplinary teamwork\n\nResource: DataViz for Biologists"
   },
   {
     "objectID": "slides/bio4bio_workshop.html#section-4",
     "href": "slides/bio4bio_workshop.html#section-4",
     "title": "Bioinformatics for Bioinformaticians",
     "section": "",
-    "text": "🛑 5. Top Hurdles in Your Usual Work\n\n🚧 Biggest day-to-day hurdles (technical/organizational)\n🧰 Effective solutions or workarounds?\n🔄 Unique recurring pain points in bioinformatics?\n🤔 What could be done collaboratively?"
+    "text": "🛑 5. Workflow Managers\n\n⏳ When do you need a workflow manager?\n🏆 Preferred workflow managers (Nextflow, Snakemake)\n🧩 Impact of workflow manager or lack thereof\n🆘 Onboarding/troubleshooting best practices"
   },
   {
     "objectID": "slides/bio4bio_workshop.html#section-5",
     "href": "slides/bio4bio_workshop.html#section-5",
     "title": "Bioinformatics for Bioinformaticians",
     "section": "",
-    "text": "📤 6. Data Sharing and Collaboration in Bioinformatics\n\n🔗 Tools for sharing data/code\n🔒 Navigating privacy/GDPR/data security\n🏷️ Metadata/workflow description standards\n🗃️ Experiences with public data repositories\n🧑‍💻 Technical/management collaboration barriers\n\nENA | GEO | Zenodo"
+    "text": "📤 6. Containers, Package Managers, and Their Integration\n\n🗂️ Frequency and type of containers used\n📦 Preferred package managers and reasons\n🧪 Experiences with new tools (Pixi, etc.)\n⚠️ Best practices/horror stories mixing containers/managers\n🕸️ Managing complex dependency trees for reproducibility\n\nSingularity | Docker | Mamba"
   },
   {
     "objectID": "slides/bio4bio_workshop.html#section-6",
@@ -67,7 +67,7 @@
     "href": "slides/bio4bio_workshop.html#section-8",
     "title": "Bioinformatics for Bioinformaticians",
     "section": "",
-    "text": "📢 9. Communicating Bioinformatics Results to Non-specialists\n\n📊 Visualization/explanation for non-specialists\n❓ Common bioinformatics communication issues\n🗣️ Handling requests for “simple” answers\n📝 Effective report/presentation tools\n🤝 Tips for interdisciplinary teamwork\n\nResource: DataViz for Biologists"
+    "text": "📢 9. Data Sharing and Collaboration in Bioinformatics\n\n🔗 Tools for sharing data/code\n🔒 Navigating privacy/GDPR/data security\n🏷️ Metadata/workflow description standards\n🗃️ Experiences with public data repositories\n🧑‍💻 Technical/management collaboration barriers\n\nENA | GEO | Zenodo"
   },
   {
     "objectID": "slides/bio4bio_workshop.html#section-9",
