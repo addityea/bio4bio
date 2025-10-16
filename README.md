@@ -46,3 +46,51 @@ Link to rendered slides: [Bio4Bio Workshop](https://raw.githack.com/addityea/bio
 - [Snakemake](https://snakemake.github.io/): A workflow management system to create reproducible and scalable data analyses
 - [Nextflow](https://www.nextflow.io/): A workflow management system to run and scale bioinformatics pipelines
 - [Dockstore](https://dockstore.org/): A platform for sharing and finding bioinformatics tools and workflows
+
+## Minutes of the meeting
+
+*16th October 2025*
+
+### Dealing with HPCs
+
+- Offline HPC is a challenge when it comes down to running workflows. Solutions include:
+- Mostly use containers. Local nodal clusters exist, especially in Uppsala University.
+- Up to date modules are delayed by IT when relying on them for installation, better use Containers
+- Bianca HPC runs courses
+
+### Trusting AI tools
+
+- AI skepticisin exists but AI is a boon as a whole
+- Validation of outputs especially from young students is important
+- Wishful thinking is a problem: AI will give the desired output
+- Important to know who is the `Pilot` and who is the `Copilot`
+- Simpler tasks like syntax correction are easier to trust
+- Niche issues for specific domains are harder to trust: Eg. Nextflow modules etc.
+- AI learns on human outputs, future models will have more inputs from the AI generated data: Thing to look out for
+- Github Copilot review is a nice sanity check
+
+### Top hurdles in bioinformatics
+
+- Pipelines are based on assumptions and if they are't met on the HPC, they break
+- Documentation is often lacking
+- Lack of standardization in file formats
+- Compute resrouces are not always available
+- Apptainer on M1 thru Docker is a solution
+- Link to the Docker to Apptainer Docker: 
+
+### Communication with non-sepcialists
+
+- Non-experts generally have a point of view that sometimes doesn't align with reality
+- Somethings that look mundane to them are actually complex: Eg. "Flip the heatmap"
+- Expected turnaround times are often unrealistic
+- Important to set expectations early on
+- People don't know what they want and confused by the results/ interpret too much from too little data
+- Results delivery is varied, somtines just a simple Excel sheet is enough, sometimes a full report is needed
+- Sometimes there are standard analysis, which makes things easier but the custom analysis is complicated at times
+
+### Workflow managers
+
+- Standard clinical nodes run things on WMs
+- Research nodes are more flexible, but WMs are still useful
+- WMs are useful for reproducibility, but not always necessary
+
